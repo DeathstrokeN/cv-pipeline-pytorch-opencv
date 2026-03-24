@@ -1,0 +1,6 @@
+{
+  "demo_dataset": "synthetic geometric shapes",
+  "note": "Illustrative placeholder metrics. Run train.py locally to generate real experiment outputs.",
+  "example_test_accuracy": 0.96,
+  "example_macro_f1": 0.95
+}
