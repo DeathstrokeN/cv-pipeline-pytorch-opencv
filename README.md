@@ -68,9 +68,9 @@ Once trained locally, the scripts also generate:
 - `sample_predictions.png`
 - `activation_maps.png`
 
-## Why this is a good GitHub project
+## Why this project
 
-This project shows that I can:
+This project shows how to :
 - structure a computer vision project cleanly
 - combine traditional image processing and deep learning
 - use PyTorch professionally for training and evaluation
